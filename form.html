@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <title>Заказ</title>
+    <link rel="stylesheet" href="./css/my.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <img class="logo" src="./images/logo.jpg" alt="Логотип магазина">
+            <h5>Интернет-магазин техники</h5>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="./index.html">Главная</a></li>
+                <li><a href="./shop.html">Каталог</a></li>
+                <li><a href="./program.html">Я и моя образовательная программа</a></li>
+                <li><a class="active" aria-current="page" href="./form.html">Заказ</a></li>
+            </ul>
+        </nav>
+
+
+        <main>
+            <h5>Заказ товара</h5>
+
+            <form action="https://www.bing.com/search" target="_blank">
+                <input type="hidden" name="q" value="order">
+
+                <label>Название товара
+                    <input type="text" name="product_name" value="Клавиатура">
+                </label>
+                <label>Количество
+                    <input type="number" name="quantity" value="1" min="1">
+                </label>
+
+                <p>Способ получения:</p>
+                <label><input type="radio" name="delivery" value="pickup"> Самовывоз</label>
+                <label><input type="radio" name="delivery" value="courier" checked> Курьер</label>
+
+                <button type="submit">Отправить заказ</button>
+            </form>
+
+        </main>
+
+        <footer>
+            <p>Глазырин Глеб, ББИ2502, контрольная работа 2</p>
+        </footer>
+    </div>
+
+</body>
+
+</html>

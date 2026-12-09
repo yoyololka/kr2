@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "title": "Монитор 24 дюйма",
+    "vendor_code": "M-24",
+    "description": "Монитор для работы и учёбы",
+    "price": 9500,
+    "img": "./images/monitor.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Монитор 27 дюймов",
+    "vendor_code": "M-27",
+    "description": "Большой монитор для дома и офиса",
+    "price": 14500,
+    "img": "./images/monitor.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Наушники",
+    "vendor_code": "H-101",
+    "description": "Накладные наушники с проводом",
+    "price": 2500,
+    "img": "./images/headphones.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Клавиатура",
+    "vendor_code": "K-201",
+    "description": "Клавиатура для ноутбука и ПК",
+    "price": 1800,
+    "img": "./images/keyboard.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Мышь",
+    "vendor_code": "MS-301",
+    "description": "Беспроводная игровая мышь",
+    "price": 3200,
+    "img": "./images/mouse.jpg"
+  },
+  {
+    "id": "6",
+    "title": "Ноутбук",
+    "vendor_code": "L-401",
+    "description": "Лёгкий ноутбук для учёбы",
+    "price": 54000,
+    "img": "./images/laptop.jpg"
+  }
+]
